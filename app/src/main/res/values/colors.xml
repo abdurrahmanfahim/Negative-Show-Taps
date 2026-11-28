@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#2563EB</color>
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_surface">#F8FAFC</color>
+    <color name="md_theme_on_surface">#0F172A</color>
+
+    <color name="status_granted">#16A34A</color>
+    <color name="status_pending">#D97706</color>
+    <color name="status_neutral">#64748B</color>
+</resources>
